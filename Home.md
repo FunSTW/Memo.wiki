@@ -1,2 +1,2 @@
 - [🎮 Unity](https://github.com/FunsTW/Memo/wiki/Shader)
-- [📚 Render](https://github.com/FunsTW/Memo/wiki/%F0%9F%93%9A-Book)
+- [📚 Render](https://github.com/FunsTW/Memo/wiki/Book)
