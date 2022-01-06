@@ -1,3 +1,4 @@
-- [Book](https://github.com/FunsTW/Memo/wiki/Book)
-- [Unity](https://github.com/FunsTW/Memo/wiki/Unity)
-- [Ray Tracing](https://github.com/FunsTW/Memo/wiki/Ray-Tracing)
+雜七雜八筆記
+Miscellaneous Notes
+雑記事項
+
