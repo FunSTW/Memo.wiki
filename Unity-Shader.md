@@ -1,5 +1,7 @@
-# Senpai Notes
+# Private
 - (My NPR Note) https://funstw.github.io/Self/private/
+
+# Senpai Notes
 - https://github.com/ColinLeung-NiloCat/ShaderNotes
 
 # Forum
