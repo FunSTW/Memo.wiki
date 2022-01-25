@@ -1,4 +1,5 @@
-# 🏷 闫令琪 GAMES
+# 🏷 GAMES
+-
   - GAMES101 - 现代计算机图形学入门 https://www.bilibili.com/video/BV1X7411F744
   - GAMES102 - 几何建模与处理 https://www.bilibili.com/video/BV1NA411E7Yr
   - GAMES103 - 基于物理的计算机动画入门 https://www.bilibili.com/video/BV12Q4y1S73g
