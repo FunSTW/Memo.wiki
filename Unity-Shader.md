@@ -1,5 +1,6 @@
 # 🏷 Senpai Notes
 - https://github.com/ColinLeung-NiloCat/ShaderNotes
+- http://walkingfat.com/category/graphics/ (https://iter01.com/558992.html)
 
 # 🏷 Forum
 - [GPU Instancing with Geometry shader](https://forum.unity.com/threads/is-it-possible-to-have-gpu-instancing-with-geometry-shader.898070/)
