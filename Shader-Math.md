@@ -2,7 +2,7 @@
 * Calculate Sin? https://en.wikipedia.org/wiki/Taylor_series
 * Simplex noise snoise [Wiki](https://en.wikipedia.org/wiki/Simplex_noise)  [Cginc](https://github.com/tuxalin/water-shader/blob/master/shaders/hlsl/snoise.cginc)  
 ##
-* Blend https://docs.unity3d.com/Packages/com.unity.shadergraph@14.0/manual/Blend-Node.html
+* Color Blend https://docs.unity3d.com/Packages/com.unity.shadergraph@14.0/manual/Blend-Node.html
   <img src="https://user-images.githubusercontent.com/45548858/170268375-574fcbd2-8c6e-40f4-9eb5-81326f0e0851.png" width="50%">  
-* Early-Z  
+* Early-Z https://hanecci.hatenadiary.org/entry/20131014
   <img src="https://user-images.githubusercontent.com/45548858/172420657-b8e2b594-4e5f-4fde-b187-fcc4579f61c7.png" width="50%">
