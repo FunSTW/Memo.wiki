@@ -5,7 +5,6 @@
 # 🏷 Issue solved
 - [No depthtexture on forward rendering when shadows disabled](https://forum.unity.com/threads/no-depthtexture-on-forward-rendering-when-shadows-disabled.519230/)
 - [GPU Instancing with Geometry shader](https://forum.unity.com/threads/is-it-possible-to-have-gpu-instancing-with-geometry-shader.898070/)
-- GrabPass Tag Must be write outside
 
 # 🏷 Other
 *  [_CameraDepthTexture -> positionWS](https://twitter.com/lil_xyzw/status/1515394906889469952/photo/1)  
