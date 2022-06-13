@@ -1,1 +1,1 @@
-[Vertex ID](https://blender.stackexchange.com/questions/3249/show-mesh-vertices-id)
+* [Enable Vertex ID](https://blender.stackexchange.com/questions/3249/show-mesh-vertices-id)
