@@ -1,7 +1,5 @@
 # 🏷 Optimization
-## PC
-* XXX
-## Mobile
+## all-in-one
 * [Tile Based Rendering (Mobile, Oculus Quest)](https://github.com/FunsTW/Memo/wiki/GPU-Realtime-Optimization)
 
 # 🏷 Oculus Quest
