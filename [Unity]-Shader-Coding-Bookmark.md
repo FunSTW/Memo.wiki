@@ -1,11 +1,19 @@
 * <img src="https://avatars.githubusercontent.com/u/7102676?s=24" height="24"> ShaderNotes https://github.com/ColinLeung-NiloCat/ShaderNotes
+
 * <img src="https://user-images.githubusercontent.com/45548858/173788400-4ac9126d-581b-4618-8b4c-7d4ec5f4dc14.png" height="24"> Cg Standard Library https://developer.download.nvidia.com/cg/index_stdlib.html
+
 * <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> HLSL in Unity https://docs.unity3d.com/Manual/SL-ShaderPrograms.html
   * Built-in shader helper functions https://docs.unity3d.com/Manual/SL-BuiltinFunctions.html
+
 * <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> GPU instancing https://docs.unity3d.com/Manual/GPUInstancing.html
   * Creating shaders that support GPU instancing https://docs.unity3d.com/Manual/gpu-instancing-shader.html
+
+* <img src="https://c.s-microsoft.com/favicon.ico?v2" height="24"> Reference for HLSL https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-reference  
+  * Semantics https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-semantics
+
 ### ShaderLab SourceCode
 * <img src="https://avatars.githubusercontent.com/u/13784902?s=24" height="24"> URPShaderViewer https://xibanya.github.io/URPShaderViewer [[Source]](https://github.com/Xibanya/URPShaderViewer)  
+
 * <img src="https://avatars.githubusercontent.com/u/13784902?s=24" height="24"> UnityShaderViewer https://xibanya.github.io/UnityShaderViewer [[Source]](https://github.com/Xibanya/UnityShaderViewer)  
 
 
