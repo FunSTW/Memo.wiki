@@ -7,6 +7,8 @@
   - GAMES201 - 高级物理引擎实战指南2020 https://www.bilibili.com/video/BV1ZK411H7Hc
   - GAMES202 - 高质量实时渲染 https://www.bilibili.com/video/BV1YK4y1T7yY
   - GAMES203 - 三维重建和理解 https://www.bilibili.com/video/BV1pw411d7aS
+-
+  - GAMES101 笔记 - https://www.notion.so/GAMES101-b0e27c856cde429b8672671a54c34817
 # 🏷 Visualize Sample Website
 -
   - TRS MVP Projection Matrix http://www.realtimerendering.com/udacity/transforms.html
