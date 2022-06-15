@@ -2,6 +2,8 @@
 * <img src="https://user-images.githubusercontent.com/45548858/173788400-4ac9126d-581b-4618-8b4c-7d4ec5f4dc14.png" height="24"> Cg Standard Library https://developer.download.nvidia.com/cg/index_stdlib.html
 * <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> HLSL in Unity https://docs.unity3d.com/Manual/SL-ShaderPrograms.html
   * Built-in shader helper functions https://docs.unity3d.com/Manual/SL-BuiltinFunctions.html
+* <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> GPU instancing https://docs.unity3d.com/Manual/GPUInstancing.html
+  * Creating shaders that support GPU instancing https://docs.unity3d.com/Manual/gpu-instancing-shader.html
 ### ShaderLab SourceCode
 * <img src="https://avatars.githubusercontent.com/u/13784902?s=24" height="24"> URPShaderViewer https://xibanya.github.io/URPShaderViewer [[Source]](https://github.com/Xibanya/URPShaderViewer)  
 * <img src="https://avatars.githubusercontent.com/u/13784902?s=24" height="24"> UnityShaderViewer https://xibanya.github.io/UnityShaderViewer [[Source]](https://github.com/Xibanya/UnityShaderViewer)  
