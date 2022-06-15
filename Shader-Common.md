@@ -1,4 +1,5 @@
 # 🏷 Math
+* Cg Standard Library https://developer.download.nvidia.com/cg/index_stdlib.html
 * Smoothstep https://en.wikipedia.org/wiki/Smoothstep
 * How calculator calculate Sin (not sure...) https://en.wikipedia.org/wiki/Taylor_series
 * Simplex noise snoise [Wiki](https://en.wikipedia.org/wiki/Simplex_noise)  [Cginc](https://github.com/tuxalin/water-shader/blob/master/shaders/hlsl/snoise.cginc)  
