@@ -11,6 +11,8 @@
 * <img src="https://c.s-microsoft.com/favicon.ico?v2" height="24"> Reference for HLSL https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-reference  
   * Semantics https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-semantics
 
+* <img src="https://gist.github.com/fluidicon.png" height="24"> Unity Shader Inspector https://gist.github.com/smkplus/2a5899bf415e2b6bf6a59726bb1ae2ec
+
 ### ShaderLab SourceCode
 * <img src="https://avatars.githubusercontent.com/u/13784902?s=24" height="24"> URPShaderViewer https://xibanya.github.io/URPShaderViewer [[Source]](https://github.com/Xibanya/URPShaderViewer)  
 
