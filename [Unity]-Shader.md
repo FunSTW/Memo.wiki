@@ -11,8 +11,8 @@
 # 🏷 Compute Shader
 * https://github.com/cinight/MinimalCompute
 
-# 🏷 Rendering realtime caustics Learn
-* https://alexanderameye.github.io/notes/realtime-caustics/
+# 🏷 Learn
+* Rendering realtime caustics https://alexanderameye.github.io/notes/realtime-caustics/
 
 # 🏷 Other
 *  [_CameraDepthTexture -> positionWS](https://twitter.com/lil_xyzw/status/1515394906889469952/photo/1)  
