@@ -11,8 +11,6 @@
 * <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> Shader Graph Node Library
 https://docs.unity3d.com/Packages/com.unity.shadergraph@14.0/manual/Node-Library.html
 
-* <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> Built in shaders Download https://unity3d.com/get-unity/download/archive
-
 * <img src="https://c.s-microsoft.com/favicon.ico?v2" height="24"> Reference for HLSL https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-reference  
   * Semantics https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-semantics
 
@@ -23,4 +21,4 @@ https://docs.unity3d.com/Packages/com.unity.shadergraph@14.0/manual/Node-Library
 
 * <img src="https://avatars.githubusercontent.com/u/13784902?s=24" height="24"> UnityShaderViewer https://xibanya.github.io/UnityShaderViewer [[Source]](https://github.com/Xibanya/UnityShaderViewer)  
 
-
+* <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> Built in shaders Download https://unity3d.com/get-unity/download/archive
