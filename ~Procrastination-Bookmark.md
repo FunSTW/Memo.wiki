@@ -5,3 +5,4 @@
 * https://github.com/cinight/MinimalCompute
 * http://walkingfat.com/category/graphics/
 * https://github.com/lilxyzw/Shader-MEMO
+* https://zhuanlan.zhihu.com/p/470030235
