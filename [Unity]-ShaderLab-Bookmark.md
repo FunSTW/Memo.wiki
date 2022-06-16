@@ -18,8 +18,8 @@ https://docs.unity3d.com/Packages/com.unity.shadergraph@14.0/manual/Node-Library
 * <img src="https://gist.github.com/fluidicon.png" height="24"> Unity Shader Inspector https://gist.github.com/smkplus/2a5899bf415e2b6bf6a59726bb1ae2ec
 
 ### ShaderLab SourceCode
-* <img src="https://avatars.githubusercontent.com/u/13784902?s=24" height="24"> URPShaderViewer https://xibanya.github.io/URPShaderViewer [[Source]](https://github.com/Xibanya/URPShaderViewer)  
+* <img src="https://avatars.githubusercontent.com/u/13784902?s=24" height="24"> URPShaderViewer https://xibanya.github.io/URPShaderViewer | [[Source]](https://github.com/Xibanya/URPShaderViewer)  
 
-* <img src="https://avatars.githubusercontent.com/u/13784902?s=24" height="24"> UnityShaderViewer https://xibanya.github.io/UnityShaderViewer [[Source]](https://github.com/Xibanya/UnityShaderViewer)  
+* <img src="https://avatars.githubusercontent.com/u/13784902?s=24" height="24"> UnityShaderViewer https://xibanya.github.io/UnityShaderViewer | [[Source]](https://github.com/Xibanya/UnityShaderViewer)  
 
 * <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> Built in shaders Download https://unity3d.com/get-unity/download/archive
