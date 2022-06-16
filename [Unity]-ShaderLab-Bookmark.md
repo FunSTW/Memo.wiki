@@ -4,6 +4,7 @@
 
 * <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> HLSL in Unity https://docs.unity3d.com/Manual/SL-ShaderPrograms.html
   * Built-in shader helper functions https://docs.unity3d.com/Manual/SL-BuiltinFunctions.html
+  * Targeting shader models and GPU features in HLSL https://docs.unity3d.com/Manual/SL-ShaderCompileTargets.html
 
 * <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> GPU instancing https://docs.unity3d.com/Manual/GPUInstancing.html
   * Creating shaders that support GPU instancing https://docs.unity3d.com/Manual/gpu-instancing-shader.html
