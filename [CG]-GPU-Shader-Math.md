@@ -6,7 +6,7 @@
 
 # 🏷 Other
 * Half-precision (0.00006,65504) https://en.wikipedia.org/wiki/Half-precision_floating-point_format
-  ![image](https://user-images.githubusercontent.com/45548858/174039810-65020a64-8274-4ed8-8b25-64f22bc4f6cb.png)
+  ![image](https://user-images.githubusercontent.com/45548858/174039948-06688a57-629f-41b8-b21f-3fec1a0d096c.png)
 
 # 🏷 Other
 * Color Blend [com.unity.shadergraph@14.0](https://docs.unity3d.com/Packages/com.unity.shadergraph@14.0/manual/Blend-Node.html)  
