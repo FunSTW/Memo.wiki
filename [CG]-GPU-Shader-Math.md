@@ -5,7 +5,7 @@
 * Simplex noise snoise [Wiki](https://en.wikipedia.org/wiki/Simplex_noise)  [Cginc](https://github.com/tuxalin/water-shader/blob/master/shaders/hlsl/snoise.cginc)  
 
 # 🏷 Other
-* Half-precision https://en.wikipedia.org/wiki/Half-precision_floating-point_format (0.00006,65504)
+* Half-precision (0.00006,65504) https://en.wikipedia.org/wiki/Half-precision_floating-point_format
 
 # 🏷 Other
 * Color Blend [com.unity.shadergraph@14.0](https://docs.unity3d.com/Packages/com.unity.shadergraph@14.0/manual/Blend-Node.html)  
