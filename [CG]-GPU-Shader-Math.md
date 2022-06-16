@@ -4,7 +4,7 @@
 * How calculator calculate Sin (not sure...) https://en.wikipedia.org/wiki/Taylor_series
 * Simplex noise snoise [Wiki](https://en.wikipedia.org/wiki/Simplex_noise)  [Cginc](https://github.com/tuxalin/water-shader/blob/master/shaders/hlsl/snoise.cginc)  
 
-# 🏷 Other
+# 🏷 Precision
 * Half-precision (0.00006,65504) https://en.wikipedia.org/wiki/Half-precision_floating-point_format
   ![image](https://user-images.githubusercontent.com/45548858/174039948-06688a57-629f-41b8-b21f-3fec1a0d096c.png)
 
