@@ -5,4 +5,4 @@
     - _MidnightCoder_ 中文短漫 [Part.1](https://www.facebook.com/midnitecoder/posts/1531878270480296) [Part.2](https://www.facebook.com/midnitecoder/posts/1598956140439175)
 
 # 🏷 Compute Shader
-* https://www.cs.cmu.edu/afs/cs/academic/class/15418-s18/www/schedule.html
+* Parallel Computer Architecture and Programming https://www.cs.cmu.edu/afs/cs/academic/class/15418-s18/www/schedule.html
