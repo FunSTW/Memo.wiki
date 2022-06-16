@@ -11,6 +11,7 @@
 
 # 🏷 Compute Shader
 * https://github.com/cinight/MinimalCompute
+* https://home.gamer.com.tw/creationDetail.php?sn=5476357
 
 # 🏷 Learn
 * Rendering realtime caustics https://alexanderameye.github.io/notes/realtime-caustics/
