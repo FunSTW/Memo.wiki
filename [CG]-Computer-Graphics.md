@@ -1,5 +1,5 @@
 # 🏷 Computer Graphics Learning
-## GAMES101
+## 🔖 GAMES101
 -
   - GAMES101 - 现代计算机图形学入门 https://www.bilibili.com/video/BV1X7411F744
   - GAMES102 - 几何建模与处理 https://www.bilibili.com/video/BV1NA411E7Yr
@@ -12,5 +12,5 @@
   - GAMES101 笔记 - https://www.notion.so/GAMES101-b0e27c856cde429b8672671a54c34817
 
 # 🏷 Visualize Sample Website
--
+## 🔖 MVP Matrix
   - TRS MVP Projection Matrix http://www.realtimerendering.com/udacity/transforms.html
