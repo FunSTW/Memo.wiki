@@ -1,0 +1,39 @@
+# 🏷 Development Optimization
+## Tile Based Rendering
+For Mobile, Android all-in-one VR (Oculus Quest, Pico, HTC VIVE FOCUS 3)
+- [How to Optimize your Oculus Quest App w/ RenderDoc: Quest Hardware and Software Offerings](https://developer.oculus.com/blog/how-to-optimize-your-oculus-quest-app-w-renderdoc-quest-hardware-and-software-offerings/)
+- [Multisample Anti-Aliasing Analysis for Quest](https://developer.oculus.com/documentation/native/android/mobile-msaa-analysis)
+- [PC Rendering Techniques to Avoid when Developing for Mobile VR](https://developer.oculus.com/blog/pc-rendering-techniques-to-avoid-when-developing-for-mobile-vr/)
+
+## Early-Z
+* Early-Z https://hanecci.hatenadiary.org/entry/20131014  
+  <img src="https://user-images.githubusercontent.com/45548858/172420657-b8e2b594-4e5f-4fde-b187-fcc4579f61c7.png" width="50%">  
+* https://www.facebook.com/midnitecoder/photos/a.1014500748884720/1014489975552464  
+  <img src="https://user-images.githubusercontent.com/45548858/172422744-c796545d-d92e-43e4-8c79-5762d2934ccd.png" width="50%">  
+
+## Alpha to Coverage
+* https://bgolus.medium.com/anti-aliased-alpha-test-the-esoteric-alpha-to-coverage-8b177335ae4f
+
+# 🏷 Learning
+## Tile Based Rendering
+### Arm Mali GPU  
+- [Arm Mali GPU Training Series Ep1.1 ~ Ep3.6](https://www.youtube.com/playlist?list=PLKjl7IFAwc4QUTejaX2vpIwXstbgf8Ik7)
+    - _MidnightCoder_ 中譯 [第一單元導讀](https://fallingcat.notion.site/Arm-Mali-GPU-Training-80ea06d26869412a990c8fa91f1b66c2)
+    - _MidnightCoder_ 中文短漫 [Part.1](https://www.facebook.com/midnitecoder/posts/1531878270480296) [Part.2](https://www.facebook.com/midnitecoder/posts/1598956140439175)
+
+##  Compute Shader
+* Parallel Computer Architecture and Programming https://www.cs.cmu.edu/afs/cs/academic/class/15418-s18/www/schedule.html
+  <details>
+  <summary>A piece of advice - andyhsieh</summary>
+  <pre>
+  Block Level (Group)
+  ▪ Programmer partitions problem into blocks of K threads each
+  ▪ 32 ≤ K ≤ 1024
+  ▪ Multiple of 32
+  This has something to do with GPU architecture, (NVIDIA WARPS = 32, AMD...)
+  Also, to further leverage GPU, many algorithms need different 'threads' to work together (e.g., you have a problem summing 4096^3 integers together). threads inside the same group can access neighbours' memory. (shared memory inside a single group/block) So it's important to choose the right number of threads per block so that each block can be fitted into the GPU architecture.  
+  You may find related information here: (CUDA programming, basically the same as compute shader programming)  
+  - https://home.gamer.com.tw/creationDetail.php?sn=5476357
+  </pre>  
+  </details>
+* #
