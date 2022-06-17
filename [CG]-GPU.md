@@ -20,7 +20,6 @@
   - https://home.gamer.com.tw/creationDetail.php?sn=5476357
   </pre>  
   </details>
-* #
 
 # 🏷 Optimization
 ## 🔖 Tile Based Rendering
