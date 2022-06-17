@@ -51,4 +51,10 @@ For Mobile, Android all-in-one VR (Oculus Quest, Pico, HTC VIVE FOCUS 3)
 
 ## 🔖 Other
 * Color Blend [com.unity.shadergraph@14.0](https://docs.unity3d.com/Packages/com.unity.shadergraph@14.0/manual/Blend-Node.html)  
-  <img src="https://user-images.githubusercontent.com/45548858/170268375-574fcbd2-8c6e-40f4-9eb5-81326f0e0851.png" width="50%">  
+  <img src="https://user-images.githubusercontent.com/45548858/170268375-574fcbd2-8c6e-40f4-9eb5-81326f0e0851.png" width="50%"> 
+
+# 🏷 Dictionary
+|  |  |  |  |
+| :-----| :---- | :---- | :---- |
+| ALU | Arithmetic logic unit | 算術邏輯單元 | 演算装置 |
+
