@@ -12,6 +12,8 @@
 * <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> Shader Graph Node Library
 https://docs.unity3d.com/Packages/com.unity.shadergraph@14.0/manual/Node-Library.html
 
+* <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> Forum  https://forum.unity.com/categories/graphics.75/
+
 * <img src="https://c.s-microsoft.com/favicon.ico?v2" height="24"> Reference for HLSL https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-reference  
   * Semantics https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-semantics
 
