@@ -5,6 +5,9 @@
 ## 🔖 Profiling 
 - [Selective Profiling for Unity](https://github.com/needle-tools/selective-profiling) Runtime deep profile individual methods
 
+## 🔖 Other
+- [AssetStudio](https://github.com/Perfare/AssetStudio)
+
 # 🏷 Physics Lighting
 ## 🔖 HDRP
 * [Unity HDRP室外场景打光流程分享（下篇）使用HDRP基于物理的光照系统](https://zhuanlan.zhihu.com/p/388896734)
