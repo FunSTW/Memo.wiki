@@ -1,8 +1,9 @@
 # Blender
 * `Blender` `Sverchok` https://youtu.be/3An0OHni1iQ
 * `3D Graphic` `Unity` 物理投影矩陣學習 https://assetstore.unity.com/packages/tools/camera/offaxiscamera-98991
-* https://youtu.be/RdN06E6Xn9E
-* https://github.com/cinight/MinimalCompute
-* http://walkingfat.com/category/graphics/
-* https://github.com/lilxyzw/Shader-MEMO
-* https://zhuanlan.zhihu.com/p/470030235
+* Low Complexity, High Fidelity: The Rendering of INSIDE https://youtu.be/RdN06E6Xn9E
+* MinimalCompute https://github.com/cinight/MinimalCompute
+* walkingfat blog http://walkingfat.com/category/graphics/
+* lilxyzw https://github.com/lilxyzw/Shader-MEMO
+* unity shaderlab优化经验总结 https://zhuanlan.zhihu.com/p/470030235
+* UniTask https://www.youtube.com/watch?v=IjE-sKYR9m0
