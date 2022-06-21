@@ -1,9 +1,9 @@
 # 🏷 Senpai
-- https://github.com/ColinLeung-NiloCat/ShaderNotes
-- http://walkingfat.com/category/graphics/ (https://iter01.com/558992.html)
-- https://catlikecoding.com/unity/tutorials/
-- https://tips.hecomi.com/archive | https://twitter.com/hecomi/media
-- https://twitter.com/lil_xyzw
+- Github Memo https://github.com/ColinLeung-NiloCat/ShaderNotes
+- Github Memo https://github.com/lilxyzw/Shader-MEMO | https://twitter.com/lil_xyzw
+- Blog http://walkingfat.com/category/graphics/ (https://iter01.com/558992.html)
+- Blog https://catlikecoding.com/unity/tutorials/
+- Blog https://tips.hecomi.com/archive | https://twitter.com/hecomi/media
 
 # 🏷 Issue solved
 - [No depthtexture on forward rendering when shadows disabled](https://forum.unity.com/threads/no-depthtexture-on-forward-rendering-when-shadows-disabled.519230/)
