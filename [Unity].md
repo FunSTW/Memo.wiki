@@ -1,9 +1,9 @@
 # 🏷 Main
 ## 🔖 Attribute
-- [NaughtyAttributes](https://github.com/dbrizov/NaughtyAttributes) Attribute Extensions for Unity
+- [NaughtyAttributes](https://github.com/dbrizov/NaughtyAttributes) Attribute Extensions for Unity.
 
 ## 🔖 Profiling 
-- [Selective Profiling for Unity](https://github.com/needle-tools/selective-profiling) Runtime deep profile individual methods
+- [Selective Profiling for Unity](https://github.com/needle-tools/selective-profiling) Runtime deep profile individual methods.
 
 ## 🔖 Other
 - [AssetStudio](https://github.com/Perfare/AssetStudio) AssetStudio is a tool for exploring, extracting and exporting assets and assetbundles.
