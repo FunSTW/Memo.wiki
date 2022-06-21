@@ -6,7 +6,7 @@
 - [Selective Profiling for Unity](https://github.com/needle-tools/selective-profiling) Runtime deep profile individual methods
 
 ## 🔖 Other
-- [AssetStudio](https://github.com/Perfare/AssetStudio)
+- [AssetStudio](https://github.com/Perfare/AssetStudio) AssetStudio is a tool for exploring, extracting and exporting assets and assetbundles.
 
 # 🏷 Physics Lighting
 ## 🔖 HDRP
