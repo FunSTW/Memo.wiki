@@ -7,3 +7,4 @@
 * lilxyzw https://github.com/lilxyzw/Shader-MEMO
 * unity shaderlab优化经验总结 https://zhuanlan.zhihu.com/p/470030235
 * UniTask https://www.youtube.com/watch?v=IjE-sKYR9m0
+* Compute Shader https://www.cs.cmu.edu/afs/cs/academic/class/15418-s18/www/schedule.html
