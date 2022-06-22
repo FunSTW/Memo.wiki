@@ -8,6 +8,7 @@
 
 * <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> GPU instancing https://docs.unity3d.com/Manual/GPUInstancing.html
   * Creating shaders that support GPU instancing https://docs.unity3d.com/Manual/gpu-instancing-shader.html
+  * <img src="https://catlikecoding.com/safari-pinned-tab.svg" height="24"> catlikecoding https://catlikecoding.com/unity/tutorials/rendering/part-19/
 
 * <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> Shader Graph Node Library
 https://docs.unity3d.com/Packages/com.unity.shadergraph@14.0/manual/Node-Library.html
