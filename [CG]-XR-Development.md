@@ -1,3 +1,6 @@
+# 🏷 News
+* Oculus https://developer.oculus.com/blog/
+
 # 🏷 Optimization
 * all-in-one mobile GPU [Tile Based Rendering (Mobile, Oculus Quest)](https://github.com/FunSTW/Memo/wiki/%5BCG%5D-GPU)
 
