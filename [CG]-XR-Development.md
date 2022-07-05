@@ -1,5 +1,6 @@
 # 🏷 News
 * Oculus https://developer.oculus.com/blog/
+* Info&Compare https://vr-compare.com/headset/oculusquest2
 
 # 🏷 Optimization
 * all-in-one mobile GPU [Tile Based Rendering (Mobile, Oculus Quest)](https://github.com/FunSTW/Memo/wiki/%5BCG%5D-GPU)
