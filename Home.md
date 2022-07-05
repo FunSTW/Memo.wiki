@@ -1,7 +1,3 @@
-[//]: # (Title: FunSTW Memo)  
-[//]: # (Author: Ku-Wen,Han)   
-[//]: # (Date: July 1, 2022)  
-
 Check the Pages →
 
 A Random development Memo~  
