@@ -34,6 +34,9 @@ For Mobile, Android all-in-one VR (Oculus Quest, Pico, HTC VIVE FOCUS 3)
 - [PC Rendering Techniques to Avoid when Developing for Mobile VR](https://developer.oculus.com/blog/pc-rendering-techniques-to-avoid-when-developing-for-mobile-vr/)
 
 # 🏷 Development
+## 🔖 HLSL
+* https://github.com/microsoft/DirectXShaderCompiler/wiki
+
 ## 🔖 Early-Z
 * Early-Z https://hanecci.hatenadiary.org/entry/20131014  
   <img src="https://user-images.githubusercontent.com/45548858/172420657-b8e2b594-4e5f-4fde-b187-fcc4579f61c7.png" width="50%">  
