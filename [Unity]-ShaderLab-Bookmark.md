@@ -17,6 +17,7 @@ https://docs.unity3d.com/Packages/com.unity.shadergraph@14.0/manual/Node-Library
 
 * <img src="https://c.s-microsoft.com/favicon.ico?v2" height="24"> Reference for HLSL https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-reference  
   * Semantics https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-semantics
+  * dx-graphics-hlsl-struct https://docs.microsoft.com/zh-tw/windows/win32/direct3dhlsl/dx-graphics-hlsl-struct
 
 * <img src="https://gist.github.com/fluidicon.png" height="24"> Unity Shader Inspector https://gist.github.com/smkplus/2a5899bf415e2b6bf6a59726bb1ae2ec
 
