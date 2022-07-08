@@ -8,6 +8,11 @@
 ## 🔖 Other
 - [AssetStudio](https://github.com/Perfare/AssetStudio) AssetStudio is a tool for exploring, extracting and exporting assets and assetbundles.
 
+# 🏷 Bake Lightingmap
+
+- [官方直播] Unity Progressive Lightmapper GPU版在三大渲染管线中的应用] https://youtu.be/-g91ZfIdcH0  
+- [Unity移动平台下的烘焙使用及优化 - UWA问答 | 博客 | 游戏及VR应用性能优化记录分享 | 侑虎科技] https://blog.uwa4d.com/archives/USparkle_Bake_scene.html
+
 # 🏷 Physics Lighting
 ## 🔖 HDRP
 * [Unity HDRP室外场景打光流程分享（下篇）使用HDRP基于物理的光照系统](https://zhuanlan.zhihu.com/p/388896734)
