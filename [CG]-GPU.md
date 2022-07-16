@@ -66,3 +66,6 @@ For Mobile, Android all-in-one VR (Oculus Quest, Pico, HTC VIVE FOCUS 3)
 | :-----| :---- | :---- | :---- |
 | ALU | Arithmetic logic unit | 算術邏輯單元 | 演算装置 |
 
+
+# 🏷 Other
+* 深度緩衝格式、深度衝突及平台差異 https://zhuanlan.zhihu.com/p/66175070?
