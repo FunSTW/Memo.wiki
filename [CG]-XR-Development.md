@@ -13,3 +13,4 @@
 | :-----| :---- | :---- | :---- |
 |  | All-in-one | 一體機 |  |
 |  |  Subsampled Layout |  |  |
+| FFR | [Fixed-Foveated Rendering](https://developer.oculus.com/documentation/native/android/mobile-ffr/) | 固定注視點渲染 |  |
