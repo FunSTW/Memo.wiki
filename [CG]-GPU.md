@@ -64,7 +64,8 @@ For Mobile, Android all-in-one VR (Oculus Quest, Pico, HTC VIVE FOCUS 3)
 # 🏷 Dictionary
 |  |  |  |  |
 | :-----| :---- | :---- | :---- |
-| ALU | Arithmetic logic unit | 算術邏輯單元 | 演算装置 |
+| ALU | Arithmetic logic unit | 算術邏輯單元 | 演算装置 |  
+  <img src="https://user-images.githubusercontent.com/45548858/181096814-68c7ee88-82f6-403d-a3d8-4d0c33b6fdb5.png" width="50%"> 
 
 
 # 🏷 Other
