@@ -18,6 +18,8 @@
 * [Unity HDRP室外场景打光流程分享（下篇）使用HDRP基于物理的光照系统](https://zhuanlan.zhihu.com/p/388896734)
 ![image](https://pic2.zhimg.com/v2-f19f9d72e7b89196f5e3ea7562ad5f55_r.jpg)
 
-# 🏷 UGUI
-## 🔖 ISSUE
+# 🏷 ISSUE
+## 🔖 UGUI
 - https://stackoverflow.com/questions/38539593/how-can-i-get-ui-element-over-which-pointer-is-in-unity3d
+## 🔖 Math
+- Update Lerp with Time.deltaTime https://www.rorydriscoll.com/2016/03/07/frame-rate-independent-damping-using-lerp/
