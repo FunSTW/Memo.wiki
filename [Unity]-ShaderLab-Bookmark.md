@@ -8,6 +8,7 @@
 
 * <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> GPU instancing https://docs.unity3d.com/Manual/GPUInstancing.html
   * Creating shaders that support GPU instancing https://docs.unity3d.com/Manual/gpu-instancing-shader.html
+  * VR SinglePassInstancing https://docs.unity3d.com/Manual/SinglePassInstancing.html
   * <img src="https://catlikecoding.com/safari-pinned-tab.svg" height="24"> catlikecoding https://catlikecoding.com/unity/tutorials/rendering/part-19/
 
 * <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> Shader Graph Node Library
