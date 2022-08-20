@@ -11,6 +11,8 @@
   * VR SinglePassInstancing https://docs.unity3d.com/Manual/SinglePassInstancing.html
   * <img src="https://catlikecoding.com/safari-pinned-tab.svg" height="24"> catlikecoding https://catlikecoding.com/unity/tutorials/rendering/part-19/
 
+* <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> VFX Graph https://docs.unity3d.com/Packages/com.unity.visualeffectgraph@15.0/manual/index.html
+
 * <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> Shader Graph Node Library
 https://docs.unity3d.com/Packages/com.unity.shadergraph@14.0/manual/Node-Library.html
 
