@@ -12,6 +12,7 @@
 # 🏷 Compute Shader
 * https://github.com/cinight/MinimalCompute
 * https://home.gamer.com.tw/creationDetail.php?sn=5476357
+* Unity Graphics Programming Series PDF Collections https://github.com/IndieVisualLab/UnityGraphicsProgrammingSeries
 
 # 🏷 Learn
 ## 🔖 Effect
