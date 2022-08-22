@@ -5,6 +5,10 @@
 ## 🔖 Profiling 
 - [Selective Profiling for Unity](https://github.com/needle-tools/selective-profiling) Runtime deep profile individual methods.
 
+## 🔖 XR
+- [Unity VR開発メモ（XR Interaction Toolkit + OpenXR Plugin）](https://framesynthesis.jp/tech/unity/xr/)
+- [Unity + WebXR開発メモ（Oculus Quest、Chrome、Firefox対応）](https://framesynthesis.jp/tech/unity/webxr/)
+
 ## 🔖 Other
 - [AssetStudio](https://github.com/Perfare/AssetStudio) AssetStudio is a tool for exploring, extracting and exporting assets and assetbundles.
 
