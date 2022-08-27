@@ -27,3 +27,5 @@
 - https://stackoverflow.com/questions/38539593/how-can-i-get-ui-element-over-which-pointer-is-in-unity3d
 ## 🔖 Math
 - Update Lerp with Time.deltaTime https://www.rorydriscoll.com/2016/03/07/frame-rate-independent-damping-using-lerp/
+## 🔖 WebGL
+- WebGL Server configuration code https://docs.unity3d.com/Manual/webgl-server-configuration-code-samples.html
