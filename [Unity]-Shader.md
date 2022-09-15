@@ -8,6 +8,7 @@
 # 🏷 Issue solved
 - [No depthtexture on forward rendering when shadows disabled](https://forum.unity.com/threads/no-depthtexture-on-forward-rendering-when-shadows-disabled.519230/)
 - [GPU Instancing with Geometry shader](https://forum.unity.com/threads/is-it-possible-to-have-gpu-instancing-with-geometry-shader.898070/)
+- [flat-lighting-without-separate-smoothing-groups](https://forum.unity.com/threads/flat-lighting-without-separate-smoothing-groups.280183/#post-3696988)
 
 # 🏷 Compute Shader
 * https://github.com/cinight/MinimalCompute
