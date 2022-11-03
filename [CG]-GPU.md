@@ -33,7 +33,7 @@ For Mobile, Android all-in-one VR (Oculus Quest, Pico, HTC VIVE FOCUS 3)
 - [Multisample Anti-Aliasing Analysis for Quest](https://developer.oculus.com/documentation/native/android/mobile-msaa-analysis)
 - [PC Rendering Techniques to Avoid when Developing for Mobile VR](https://developer.oculus.com/blog/pc-rendering-techniques-to-avoid-when-developing-for-mobile-vr/)
 - [Top Tips from Arm for VR Asset Optimization](https://developer.oculus.com/blog/top-tips-from-arm-for-vr-asset-optimization/)
-
+- [Optimizing Virtual Reality: Understanding Multiview](https://community.arm.com/arm-community-blogs/b/graphics-gaming-and-vr-blog/posts/optimizing-virtual-reality-understanding-multiview)
 # 🏷 Development
 ## 🔖 HLSL
 * https://github.com/microsoft/DirectXShaderCompiler/wiki
