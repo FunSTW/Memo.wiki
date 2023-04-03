@@ -2,21 +2,21 @@
 
 * <img src="https://user-images.githubusercontent.com/45548858/173788400-4ac9126d-581b-4618-8b4c-7d4ec5f4dc14.png" height="24"> Cg Standard Library https://developer.download.nvidia.com/cg/index_stdlib.html
 
-* <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> HLSL in Unity https://docs.unity3d.com/Manual/SL-ShaderPrograms.html
+* <img src="https://cdn-icons-png.flaticon.com/512/5969/5969346.png" height="24"> HLSL in Unity https://docs.unity3d.com/Manual/SL-ShaderPrograms.html
   * Built-in shader helper functions https://docs.unity3d.com/Manual/SL-BuiltinFunctions.html
   * Targeting shader models and GPU features in HLSL https://docs.unity3d.com/Manual/SL-ShaderCompileTargets.html
 
-* <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> GPU instancing https://docs.unity3d.com/Manual/GPUInstancing.html
+* <img src="https://cdn-icons-png.flaticon.com/512/5969/5969346.png" height="24"> GPU instancing https://docs.unity3d.com/Manual/GPUInstancing.html
   * Creating shaders that support GPU instancing https://docs.unity3d.com/Manual/gpu-instancing-shader.html
   * VR SinglePassInstancing https://docs.unity3d.com/Manual/SinglePassInstancing.html
   * <img src="https://catlikecoding.com/safari-pinned-tab.svg" height="24"> catlikecoding https://catlikecoding.com/unity/tutorials/rendering/part-19/
 
-* <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> VFX Graph https://docs.unity3d.com/Packages/com.unity.visualeffectgraph@15.0/manual/index.html
+* <img src="https://cdn-icons-png.flaticon.com/512/5969/5969346.png" height="24"> VFX Graph https://docs.unity3d.com/Packages/com.unity.visualeffectgraph@15.0/manual/index.html
 
-* <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> Shader Graph Node Library
+* <img src="https://cdn-icons-png.flaticon.com/512/5969/5969346.png" height="24"> Shader Graph Node Library
 https://docs.unity3d.com/Packages/com.unity.shadergraph@14.0/manual/Node-Library.html
 
-* <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> Forum  https://forum.unity.com/categories/graphics.75/
+* <img src="https://cdn-icons-png.flaticon.com/512/5969/5969346.png" height="24"> Forum  https://forum.unity.com/categories/graphics.75/
 
 * <img src="https://c.s-microsoft.com/favicon.ico?v2" height="24"> Reference for HLSL https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-reference  
   * Semantics https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-semantics
@@ -32,7 +32,7 @@ https://docs.unity3d.com/Packages/com.unity.shadergraph@14.0/manual/Node-Library
 
 * <img src="https://avatars.githubusercontent.com/u/13784902?s=24" height="24"> UnityShaderViewer https://xibanya.github.io/UnityShaderViewer | [[Source]](https://github.com/Xibanya/UnityShaderViewer)  
 
-* <img src="https://unity.com/themes/contrib/unity_base/images/favicons/favicon.ico" height="24"> Built in shaders Download https://unity3d.com/get-unity/download/archive
+* <img src="https://cdn-icons-png.flaticon.com/512/5969/5969346.png" height="24"> Built in shaders Download https://unity3d.com/get-unity/download/archive
 
 ### Preview / Calculater
 * <img src="https://www.andre-gaschler.com/rotationconverter/rotation-icon.svg" height="24"> 3D Rotation Converter https://www.andre-gaschler.com/rotationconverter/
