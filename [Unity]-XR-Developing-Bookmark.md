@@ -7,3 +7,6 @@
 # <img src="https://static.xx.fbcdn.net/rsrc.php/y9/r/tL_v571NdZ0.svg" height="24"> Meta / Oculus / Quest
 * Forums
   * https://communityforums.atmeta.com/t5/Developer/ct-p/developer
+# <img src="https://images.contentstack.io/v3/assets/blt08c1239a7bff8ff5/bltdff1a2920dd347a5/63f5068a97790d11728d0a6d/U_Logo_Small_black.svg" height="24"> Unity
+* Plugin
+  * OpenXR https://docs.unity3d.com/Packages/com.unity.xr.openxr@1.7/manual/index.html
